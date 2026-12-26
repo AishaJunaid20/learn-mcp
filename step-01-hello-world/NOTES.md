@@ -1,4 +1,3 @@
-
 ## Reflection
 
 ### What I learned
@@ -6,11 +5,25 @@ I learned how to build and deploy a remote MCP server using TypeScript and Cloud
 
 I created two MCP tools:
 - `greet`: Accepts a person's name and returns a greeting.
-- `get_time`: Returns the current time for a specified timezone.
+- `get_time`: Returns the current time in a specified timezone.
 
-I also learned how to use Zod for input validation, run TypeScript checks, write and execute automated tests, test MCP tools using MCP Inspector, and deploy my server to Cloudflare Workers.
+I also learned how to use Zod for input validation, run TypeScript checks, write automated tests, and deploy my server to Cloudflare Workers.
 
-Finally, I learned how to connect my custom MCP server to Claude.
+### Testing and Results
+I tested my MCP server locally using MCP Inspector and verified that both tools worked correctly.
+
+I also deployed the server to Cloudflare Workers and connected it successfully to both Claude and ChatGPT.
+
+- TypeScript typecheck: Passed
+- Automated tests: Passed
+- MCP Inspector testing: Passed
+- Cloudflare deployment: Successful
+- Claude connection: Successful
+- ChatGPT connection: Successful
+- `greet` tool: Successfully tested on both platforms.
+- `get_time` tool: Successfully tested on both platforms.
+
+I captured screenshots of the successful tool executions as proof of testing.
 
 ### What was hard and how I got past it
 One of the biggest challenges was setting up the project correctly and resolving dependency and TypeScript errors. My initial automated test also failed because it was still testing the old Hello World endpoint instead of the new MCP endpoint.
