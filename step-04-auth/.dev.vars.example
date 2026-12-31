@@ -1,0 +1,10 @@
+# Copy this file to .dev.vars for local development.
+# Do NOT commit .dev.vars or put real secrets in .dev.vars.example.
+
+# Generate a strong random secret locally (for example: openssl rand -base64 32).
+BETTER_AUTH_SECRET=replace-with-a-random-32-byte-base64-secret
+
+# Local origin where `npm run dev` (cf dev + Vite) serves the Worker.
+# Default Vite port is 5173 (update if your dev server prints a different port).
+# For deployed Workers, set this to your HTTPS workers.dev origin with no trailing slash.
+BETTER_AUTH_URL=http://localhost:5173
